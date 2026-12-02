@@ -2,7 +2,7 @@
   File: items.js
   Author: UG.
   Created: 2025-08-02
-  Last Updated: 2026-11-19
+  Last Updated: 2026-12-02
   Description: 
     各カテゴリ（X68000、艦これ など）のアイテム定義を格納するデータファイル。
     HTML本体から <script src="items.js"> により読み込まれる。
@@ -33,15 +33,18 @@
         // Item of Windows
         const item_windows = [
             "Windows",
-            5,
-            ITEM_WEBTOOL, "Coda Prototype version 0.00", "./index.html", "",
-                          "多機能音楽プレイヤー",
+            6,
+//            ITEM_WEBTOOL, "Coda Prototype version 0.00", "./index.html", "",
+//                          "多機能音楽プレイヤー",
 
-            ITEM_WEBTOOL, "NViewer Prototype version 0.00", "./index.html", "",
+            ITEM_WEBTOOL, "NViewer version 0.20",
+                          "https://github.com/shimase68000/nviewer/",
+                          "2026-12-02T20:20:00",
                           "フレームレス画像ビューア",
+                          "https://github.com/shimase68000/nviewer/releases/download/v0.20/nviewer-0.20.zip"
 
-            ITEM_WEBTOOL, "VMixer Prototype version 0.00", "./index.html", "",
-                          "ボリュームコントローラ"
+//            ITEM_WEBTOOL, "VMixer Prototype version 0.00", "./index.html", "",
+//                          "ボリュームコントローラ",
         ];
 
         // Item of X68000
@@ -101,6 +104,5 @@
                           "2025年節分イベントの豆数計算ツール（開催期間：2025-01-28～2025-02-28）"
         ];
 
-//      const items = [ item_windows, item_x68000, item_spec, item_kancolle ];
-        const items = [ item_x68000, item_spec, item_kancolle ];
+        const items = [ item_windows, item_x68000, item_spec, item_kancolle ];
         const STR_FOOTER = `Copyright &copy; 2025-2026 UG.<br>This software is released under the MIT License.`;
