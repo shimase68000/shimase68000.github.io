@@ -2,7 +2,7 @@
   File: items.js
   Author: UG.
   Created: 2025-08-02
-  Last Updated: 2026-12-02
+  Last Updated: 2026-12-03
   Description: 
     各カテゴリ（X68000、艦これ など）のアイテム定義を格納するデータファイル。
     HTML本体から <script src="items.js"> により読み込まれる。
@@ -44,7 +44,16 @@
                           "https://github.com/shimase68000/nviewer/releases/download/v0.20/nviewer-0.20.zip"
 
 //            ITEM_WEBTOOL, "VMixer Prototype version 0.00", "./index.html", "",
-//                          "ボリュームコントローラ",
+//                          "Volume Controller",
+
+//            ITEM_WEBTOOL, "MTimer Prototype version 0.00", "./index.html", "",
+//                          "Automatic Night Light",
+
+//            ITEM_WEBTOOL, "XPad Prototype version 0.00", "./index.html", "",
+//                          "Pad Player",
+
+//            ITEM_WEBTOOL, "XSeq Prototype version 0.00", "./index.html", "",
+//                          "Sequencer",
         ];
 
         // Item of X68000
